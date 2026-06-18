@@ -61,8 +61,9 @@ AI & Machine Learning Student | UI/UX Enthusiast | Developer
 
 ## 🌐 Connect With Me
 
-- LinkedIn: Add your LinkedIn link here
-- Email: Add your email here
+- LinkedIn: www.linkedin.com/in/aatla-pavani-89a8513b5
+- Email: pavaniaatla@gmail.com
+- Portfolio : https://pavani-portfolio-teal.vercel.app/
 
 
 ⭐ Always learning, designing, and building something new
