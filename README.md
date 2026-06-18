@@ -1,16 +1,68 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Aatla Pavani</h1>
 
-<!--
-**Pavani-170706/Pavani-170706** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+AI & Machine Learning Student | UI/UX Enthusiast | Developer
+</h3>
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About Me
+
+- 🎓 B.Tech student specializing in Artificial Intelligence & Machine Learning
+- 🌱 Currently learning Data Structures, Machine Learning, and UI/UX Design
+- 🎨 Interested in creating user-friendly digital experiences
+- 💻 Passionate about building real-world applications
+- 🚀 Exploring AI, Web Development, and Design
+
+
+## 🛠️ Tech Stack
+
+### Languages
+- Python
+- Java
+- C
+
+### AI & Machine Learning
+- Machine Learning
+- Deep Learning
+- TensorFlow
+- OpenCV
+
+### Web Development
+- HTML
+- CSS
+- JavaScript
+- Flask
+
+### Database
+- MySQL
+
+### Design
+- Figma
+- UI/UX Design
+
+
+## 🚀 Projects
+
+### 💻 Employee Management System
+- Developed a system to manage employee records efficiently
+- Implemented database operations and user management
+
+
+### 🎨 UI/UX Design Projects
+- Creating modern and user-centered designs using Figma
+
+
+## 📊 GitHub Stats
+
+![Pavani's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Pavani-170706&show_icons=true)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Pavani-170706)
+
+
+## 🌐 Connect With Me
+
+- LinkedIn: Add your LinkedIn link here
+- Email: Add your email here
+
+
+⭐ Always learning, designing, and building something new
