@@ -19,6 +19,7 @@ AI & Machine Learning Student | UI/UX Enthusiast | Developer
 ### Languages
 - Python
 - Java
+- C++
 - C
 
 ### AI & Machine Learning
@@ -32,9 +33,11 @@ AI & Machine Learning Student | UI/UX Enthusiast | Developer
 - CSS
 - JavaScript
 - Flask
+- React
 
 ### Database
 - MySQL
+- MongoDB
 
 ### Design
 - Figma
